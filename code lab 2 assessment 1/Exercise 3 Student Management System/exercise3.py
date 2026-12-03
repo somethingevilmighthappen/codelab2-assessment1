@@ -13,7 +13,7 @@ MAX_TOTAL_MARK = (3 * MAX_COURSEWORK_MARK) + MAX_EXAM_MARK  # 160
 
 
 def load_students(filename):
-    """Read and validate student records from the data file."""
+    #read and validate student records from the data file
     students = []
 
     with filename.open("r", newline="", encoding="utf-8-sig") as data_file:
@@ -111,7 +111,7 @@ def get_results(student):
 
 
 def format_student(student):
-    """Format one student's results for display."""
+    #format one student's results for display
     coursework_total, total_score, percentage, grade = get_results(student)
 
     return (
@@ -127,7 +127,7 @@ def format_student(student):
 
 
 def display_report(text):
-    """Replace the output area with the supplied report."""
+    #replace the output area with the supplied report
     output_box.config(state="normal")
     output_box.delete("1.0", tk.END)
     output_box.insert(tk.END, text)
@@ -135,7 +135,7 @@ def display_report(text):
 
 
 def view_all_students():
-    """Show every student and the class average percentage."""
+    #show every student and the class average percentage
     report = "".join(format_student(student) for student in students)
 
     average_percentage = sum(
@@ -150,7 +150,7 @@ def view_all_students():
 
 
 def view_individual_student():
-    """Find a student by student code or full name."""
+    #find a student by student code or full name
     search_value = search_entry.get().strip()
 
     if not search_value:
@@ -172,7 +172,7 @@ def view_individual_student():
 
 
 def view_highest_student():
-    """Show the student with the highest overall score."""
+    #show the student with the highest overall score.
     student = max(students, key=lambda item: get_results(item)[1])
     display_report(
         "Student with the highest overall score\n\n"
@@ -181,7 +181,7 @@ def view_highest_student():
 
 
 def view_lowest_student():
-    """Show the student with the lowest overall score."""
+    #show the student with the lowest overall score
     student = min(students, key=lambda item: get_results(item)[1])
     display_report(
         "Student with the lowest overall score\n\n"
@@ -272,3 +272,6 @@ root.mainloop()
 
 #references and links
 #this entire playlist https://youtube.com/playlist?list=PL105eZx4YyKzHf0QPaHPuOWfe2MxX8bhn&si=1IKM8vM-xubHtJQi
+#ok this one actually sucked aswell
+#lots of working to do with a database/dictionary
+#otherwise by defining a few commands and using lambda i was able to display highest/lowest grades

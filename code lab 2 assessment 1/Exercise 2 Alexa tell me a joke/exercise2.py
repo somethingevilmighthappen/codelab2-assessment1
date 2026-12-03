@@ -191,3 +191,13 @@ root.mainloop()
 #a good amount of lines were used from the resources that the tutor provided (pretty awesome!)
 #https://youtu.be/n6EcLv7ICtI
 #https://youtu.be/lYvm-m-MzGI
+
+#explanation time again
+#ok so this one i actually put more effort, especially with the design since i decided to make it like a phone app
+#of course i made sure that the code would read randomJokes.txt (which is where all of the jokes come from)
+#buttons added with functionality so you can click to generate jokes
+#and then you can press the punchline to see the result of the joke
+#these jokes stink but i guess thats pretty funny in its own right
+#you may have noticed but i didnt really try to change the icons on these apps
+#the math quiz one man
+#it was working for a bit then it stopped so i just removed it entirely (pretty sure i did this)

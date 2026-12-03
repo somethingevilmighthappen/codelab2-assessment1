@@ -346,3 +346,14 @@ root.mainloop()
 #https://www.w3schools.com/python/python_tkinter_entry.asp
 #https://www.w3schools.com/python/python_tkinter_after.asp
 
+#explanation time!!
+# so the very first question was to make a math quiz and it started off pretty easy actually
+# i got the multiple frames down pretty quickly then i got pretty frustrated with the rest of it
+# man i sure enjoyed replaying the app over and over for changes that didnt even work 
+# obviously i started watching videos and guide on how to overcome or make these features work
+# as for the design choices i honestly just wanted to get out of the math quiz as quickly as possible because it was the first question
+# spending alot of time on it felt pretty bad so thats the reason why the design of the quiz is so simple and unintresting
+# atleast all of the features work so thats great like the entry boxes, the random questions and the ranges depending on the difficulty
+# also the timer which was really tricky
+# adding commands like the operator so i could add subtraction to the quiz
+
